@@ -1,0 +1,21 @@
+{
+    "formatVersion":  1,
+    "releases":  [
+                     {
+                         "date":  "2026-12-25",
+                         "features":  [
+                                          {
+                                              "text":  "HoshiNeko now checks GitHub for new Android releases.",
+                                              "title":  "GitHub updates"
+                                          }
+                                      ],
+                         "fixes":  [
+                                       {
+                                           "text":  "Update metadata and Android release downloads now come from the HoshiNeko GitHub repository.",
+                                           "title":  "Android updater"
+                                       }
+                                   ],
+                         "version":  "1.0.01"
+                     }
+                 ]
+}
