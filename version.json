@@ -1,7 +1,1 @@
-{
-    "formatVersion":  1,
-    "latest":  "1.0.08+32",
-    "requiredVersion":  "1.0.08+32",
-    "androidUrl":  "https://github.com/Lauchieaner/HoshiNeko/releases/download/v1.0.08/app-release.apk",
-    "windowsUrl":  ""
-}
+{"formatVersion":1,"latest":"1.0.09+33","requiredVersion":"1.0.09+33","androidUrl":"https://github.com/Lauchieaner/HoshiNeko/releases/download/v1.0.09/app-release.apk","windowsUrl":""}
